@@ -1,2 +1,4 @@
 *.yml
 *.csv
+config.bat
+node_modules
